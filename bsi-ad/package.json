@@ -1,0 +1,23 @@
+{
+  "name": "bsi-ad",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Iklan motion graphics BSI (tugas kuliah) dengan Remotion",
+  "scripts": {
+    "dev": "remotion studio",
+    "build": "remotion render BSI-Ad out/bsi-ad.mp4",
+    "preview-frame": "remotion still BSI-Ad out/frame.png --frame=60",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.548",
+    "@remotion/google-fonts": "4.0.548",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.548"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.12",
+    "typescript": "5.6.3"
+  }
+}
